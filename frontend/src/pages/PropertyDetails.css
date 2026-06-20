@@ -1,0 +1,21 @@
+.detail-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 15px;
+}
+
+.detail-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  .detail-container {
+    padding: 10px;
+  }
+
+  .detail-img {
+    height: auto;
+  }
+}
